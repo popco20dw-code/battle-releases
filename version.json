@@ -1,6 +1,6 @@
 {
-  "version_code": 3,
-  "version_name": "0.3.0",
-  "apk_url": "https://github.com/popco20dw-code/battle-releases/raw/main/apks/battle-0.3.0.apk",
-  "notes": "팀 색 테두리로 같은 캐릭터끼리도 팀 구분"
+  "version_code": 4,
+  "version_name": "0.4.0",
+  "apk_url": "https://github.com/popco20dw-code/battle-releases/raw/main/apks/battle-0.4.0.apk",
+  "notes": "스킬·점프 버튼 반응 개선(조금 일찍 눌러도 나가요)"
 }
