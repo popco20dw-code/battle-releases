@@ -1,6 +1,6 @@
 {
-  "version_code": 4,
-  "version_name": "0.4.0",
-  "apk_url": "https://github.com/popco20dw-code/battle-releases/raw/main/apks/battle-0.4.0.apk",
-  "notes": "스킬·점프 버튼 반응 개선(조금 일찍 눌러도 나가요)"
+  "version_code": 5,
+  "version_name": "0.5.0",
+  "apk_url": "https://github.com/popco20dw-code/battle-releases/raw/main/apks/battle-0.5.0.apk",
+  "notes": "가드 버튼, 무대 모서리 자동 매달리기, 히트스톱·화면 흔들림·진동 추가"
 }
